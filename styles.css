@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  width: 260px;
+}
+
+h3 {
+  margin-top: 0;
+}
+
+p {
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+div {
+  background: #f3f3f3;
+  padding: 6px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  border-radius: 4px;
+}
